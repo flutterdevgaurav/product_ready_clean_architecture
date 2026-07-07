@@ -18,7 +18,7 @@ class ProductRemoteDataSourceImpl implements ProductRemoteDataSource {
     } on DioException catch (e) {
       throw Exception(e.message);
     } catch (e) {
-      throw Exception('Failed to fetch products: $e');
+      throw Exception('Failed to fetch products!: $e');
     }
   }
 }
